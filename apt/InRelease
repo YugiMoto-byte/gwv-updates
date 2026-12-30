@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: gwv
+Date: Wed, 30 Dec 2026 13:19:32 +0000
+Description: GWV's own packages
+Label: GWV
+Origin: GWV
+Suite: gwv
+MD5Sum:
+ 206f132847bdae1dc487895100c89ee1            25610 Packages
+SHA1:
+ 04275457fd254575fd383aa695615949599c76a0            25610 Packages
+SHA256:
+ 8935fec1a6d3d27669df02caefefe90a2ea457082eda3467fd4687ce986fa2b4            25610 Packages
+SHA512:
+ 89a94cc9b078918b30070cc539a918a43d3c457810f2cfda86c9723a0ab284df9ad4940d5a579f8565633bf957f22a89e8132cbb267cea5ebd9d7159e27d8da9            25610 Packages
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSnMKW+e7CPGcEwS4DFAdpPfM7R9AUCazUE5AAKCRDFAdpPfM7R
+9I/yAP0bBmBL7g/syy+pQmxKqDcbGJv1bH70ZkChdS5RCkmsfwEAkKFee5DUwxrC
+0lj3BeIsSA2MrFTshNLqg0lUngvpgg0=
+=etaA
+-----END PGP SIGNATURE-----

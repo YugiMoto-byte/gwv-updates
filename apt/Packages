@@ -1,0 +1,421 @@
+Package: graphe
+Architecture: amd64
+Version: 0.1.1
+Priority: optional
+Section: otherosfs
+Maintainer: graphe <graphe@localhost>
+Installed-Size: 920
+Depends: libc6 (>= 2.34), libgcc-s1, python3 (>= 3.10), curl, ca-certificates, tar, gzip, zenity, bubblewrap, xdg-dbus-proxy, x11-utils, libnotify-bin, xdg-utils, xdg-user-dirs, desktop-file-utils, shared-mime-info
+Filename: pool/graphe_0.1.1_amd64.deb
+Size: 384884
+MD5sum: c2086d0f173b85a86a4219169e29e402
+SHA1: 57ef92f6c92849297fd44c71d66534f92e38093b
+SHA256: 64173f3f68cfd75b5a49c699094e4d2caf2651d9b22382d234e8c5a0f35cfd81
+SHA512: affeb438e039ef67ebe512f0434f9a802f3436d6e5ee6a458b8daaff0a17806fa536becd70d153720c8e5b3ca5bc2661a68492fddbb31b5fd5cfc95cdd17b55d
+Description: run Windows programs with a double-click
+ Opens Windows .exe files like any other program. Installed programs get menu
+ entries and desktop icons, and can be uninstalled from there.
+ .
+ Proton, which runs the programs, is downloaded the first time one is opened
+ unless another program has already installed it (about 3 GB of disk space).
+
+Package: graphe
+Architecture: amd64
+Version: 0.1.2
+Priority: optional
+Section: otherosfs
+Maintainer: graphe <graphe@localhost>
+Installed-Size: 948
+Depends: libc6 (>= 2.34), libgcc-s1, python3 (>= 3.10), curl, ca-certificates, tar, gzip, zenity, bubblewrap, xdg-dbus-proxy, x11-utils, libnotify-bin, xdg-utils, xdg-user-dirs, desktop-file-utils, shared-mime-info
+Filename: pool/graphe_0.1.2_amd64.deb
+Size: 394640
+MD5sum: 2aab85ca02796d67b89b45541a66cea8
+SHA1: 4ec904f455cb198003caab1ea26bbfed7af732c9
+SHA256: c3140eb1eb775cdc3fde3fc91c3cef51c3e80811f84d57d1d101002d03dff9c2
+SHA512: f387d99affdc2c3e9ef244f1b1701ef2a672713a2975a41309fbc9f622f4d1a6ac735e2ffcb1b0fc9414d39f2ae77aad2e5ce63638491d64a5860b25e99e4a49
+Description: run Windows programs with a double-click
+ Opens Windows .exe files like any other program. Installed programs get menu
+ entries and desktop icons, and can be uninstalled from there.
+ .
+ Proton, which runs the programs, is downloaded the first time one is opened
+ unless another program has already installed it (about 3 GB of disk space).
+
+Package: gwv-apps
+Architecture: all
+Version: 0.7
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, gwv-updater (>= 0.7), apt, ca-certificates, systemd
+Filename: pool/gwv-apps_0.7_all.deb
+Size: 8142
+MD5sum: 2f5f6e7ad231b7d3032f1f0af76422b4
+SHA1: 25d6b8d8c2a7dfe956010495b3fe4d1cb635089f
+SHA256: 14081047fbbc2e662e987365cc1be8f8cf8bb2e40f3213fc57af3f349ec944fc
+SHA512: 0780f88e928c5e62abad065fde64399ebcaac235d1b1ec623c6e7a0d551f756b43e5197d7ad678bb0cd86f3b9108f690a90439959a9d9450505bfdbbe194782f
+Description: fetches the programs that are not in GWV's image
+ Steam, Wine, GE-Proton, Waterfox, Discord and VS Code come straight from
+ Debian and their makers during the installation. What could not be fetched
+ then follows by itself once the computer is online. Programs that were
+ there and have been removed are never brought back.
+
+Package: gwv-apps
+Architecture: all
+Version: 1.0
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, gwv-updater (>= 0.7), apt, ca-certificates, systemd
+Filename: pool/gwv-apps_1.0_all.deb
+Size: 8932
+MD5sum: 8a032f2feca9b920594fe57449eb38e0
+SHA1: 5f9e5f4a74976dbbcad4e62ca4356f8a1495eabe
+SHA256: a8923e95edbbdc49e1709d0aee9c91a9441771f982943da6a3383979b515dd3f
+SHA512: b832a88f39898877923120adde2f1e88b059bd493dbf014794df914d69a3608b80bff5d27a78b1d7069a0052f69ed79f2ca89efefc8169eff6b06e3c41177fa8
+Description: fetches the programs that are not in GWV's image
+ Steam, Wine, GE-Proton, Waterfox, Discord and VS Code come straight from
+ Debian and their makers during the installation. What could not be fetched
+ then follows by itself once the computer is online. Programs that were
+ there and have been removed are never brought back.
+
+Package: gwv-archive
+Architecture: all
+Version: 0.7
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, apt (>= 3.0), python3-gi, gir1.2-gtk-3.0,
+ pkexec, polkitd
+Filename: pool/gwv-archive_0.7_all.deb
+Size: 10370
+MD5sum: 4ef9b783d1c84556aa6618e103b715fe
+SHA1: 265af3ef95e01a67023b6b592a4cf6c66645b1ca
+SHA256: b014c29bee53795a450cf6f4785ebea5c6f7e966388cae4268fc975260410792
+SHA512: 8c5d4b11455db34a00eb0428f8989de43b6a2f9acad5df092adfa13eb6f653ef1c4b1d68ca5804a668d828a65951082b9902e678005499e8efec5cd96580b988
+Description: updates for GWV's own packages
+ The key, the package source and the gwv-repo command, which says where new
+ versions of Graphe and the GWV tools come from: a folder on a disk or a web
+ address. Debian's updates do not depend on that place being reachable.
+
+Package: gwv-archive
+Architecture: all
+Version: 1.0
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, apt (>= 3.0), python3-gi, gir1.2-gtk-3.0,
+ pkexec, polkitd
+Filename: pool/gwv-archive_1.0_all.deb
+Size: 11140
+MD5sum: 5d7883422bf028e4080b6e2a34e46c09
+SHA1: 4cab3485609c49934216e5c72c2c80b9cce7faeb
+SHA256: b3463d6e03b957511bd614390297e08848e45b51259ca7a969ed18473074eea8
+SHA512: ebd0f40f00cdb350c91108047edb65d56f6d8951de3b4f6eed43285f5772a7c3255b273d80bed3207f41f39aa37b0a4f6ddbd6edfa0d44bbe80f7d815a2034a0
+Description: updates for GWV's own packages
+ The key, the package source and the gwv-repo command, which says where new
+ versions of Graphe and the GWV tools come from: a folder on a disk or a web
+ address. Debian's updates do not depend on that place being reachable.
+
+Package: gwv-artwork
+Architecture: all
+Version: 0.7
+Maintainer: GWV <gwv@localhost>
+Depends: plymouth, plymouth-themes, plymouth-label
+Filename: pool/gwv-artwork_0.7_all.deb
+Size: 10869070
+MD5sum: 69a11de81780a65aa38f9cfd877e7bf0
+SHA1: 714ba0bd88c8f1058571a4ce66aa357c131ad99c
+SHA256: 3d71f70ac046cd388853b74ef49d8fcf1ee3d36bc8fe76d37f7069efb20a4a6e
+SHA512: 6176f027e6658eb5f2276b8a984f76270600b168d3f08da19c0d7574199a8856b8d842998af1b4842ea4488757e46b558fee22866c38a1c74ba938beb92f392d
+Description: GWV wallpapers, logo icons and start-up picture
+
+Package: gwv-artwork
+Architecture: all
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: plymouth, plymouth-themes, plymouth-label
+Filename: pool/gwv-artwork_1.0_all.deb
+Size: 10870272
+MD5sum: 56c5f9652cd8f020a7d9d7176480686f
+SHA1: 75950eaf5b26b675d3be8c918f8af810afedd0cf
+SHA256: bb7445c5c8bfd0196a7165254976bb9e4bf3d266aa4bfa08541a43ad79d53a9f
+SHA512: 229d4bad5d6203944f4a849fbe798b4a96ca2fb3cc2ffc7b699f1f037644f73a8a530371732dca02922990eccfc3b1b478ad5dd11d23f481a6830bb4f13c1fe7
+Description: GWV wallpapers, logo icons and start-up picture
+
+Package: gwv-desktop
+Architecture: amd64
+Version: 0.7.2
+Maintainer: GWV <gwv@localhost>
+Depends: gwv-settings, gwv-artwork, gwv-themes, gwv-archive, gwv-updater, gwv-apps, graphe, cinnamon-core, nemo-fileroller, lightdm, slick-greeter, xserver-xorg, xwayland, xdg-desktop-portal-xapp, xdg-desktop-portal-gtk, pipewire-audio, network-manager-applet, sudo, mint-y-icons, fonts-noto-core, mesa-vulkan-drivers, libgl1-mesa-dri, os-prober, systemd-timesyncd
+Recommends: vlc, cinnamon-l10n, xdg-user-dirs-gtk, lightdm-settings, gnome-terminal, gnome-calculator, gnome-disk-utility, gnome-system-monitor, baobab, pluma, atril, eog, file-roller, gucharmap, simple-scan, fonts-noto-color-emoji, fonts-dejavu, fonts-liberation, hunspell-el, hunspell-en-us, bluez, blueman, pavucontrol, cups, system-config-printer, ipp-usb, avahi-daemon, printer-driver-foo2zjs, printer-driver-splix, printer-driver-brlaser, printer-driver-escpr, printer-driver-gutenprint, openprinting-ppds, gnome-software, gnome-software-plugin-deb, packagekit, synaptic, timeshift, gparted, ufw, gufw, fwupd, systemd-zram-generator, mesa-va-drivers, vulkan-tools, curl, git, nano, less, bash-completion, man-db, btrfs-progs, ntfs-3g, exfatprogs, dosfstools, unzip, 7zip, gstreamer1.0-plugins-ugly, libavcodec-extra, ffmpegthumbnailer, unrar, mintstick, bulky, deja-dup, cifs-utils, network-manager-openvpn-gnome, seahorse, power-profiles-daemon, smartmontools, ethtool, pulseaudio-utils, wsdd, intel-media-va-driver, i965-va-driver, firmware-intel-sound, firmware-cirrus, firmware-libertas, firmware-intel-misc, gwv-welcome, gwv-nemo-share, gwv-drivers
+Suggests: waterfox, discord, code, gwv-proton-ge, steam-installer, steam-devices, mesa-vulkan-drivers:i386, libgl1-mesa-dri:i386, libgl1:i386, gamemode, mangohud, gamescope, wine, wine64, winetricks
+Conflicts: wine-binfmt
+Filename: pool/gwv-desktop_0.7.2_amd64.deb
+Size: 1484
+MD5sum: 44ae078eeb3ae4b19be396a6000a1fbd
+SHA1: b55528e5cb4ee058258b1a64df2987d89854b355
+SHA256: 8e8f773c287047f515ba9001737f10821516346e4c2aac66d44b016d540f96ad
+SHA512: 30e6b4f509b365c62d334e3061602c2161bd5a5e8c4cbddc79da37ec8219cf8267413db96d9cce9b3f71c88e63ba50947502d92770cd0a3561f5e5befff18183
+Description: The GWV desktop: Cinnamon and Graphe
+ Installs everything that makes up GWV. The recommended applications can be
+ removed freely. gwv-apps adds Steam, Wine, GE-Proton, Waterfox, Discord and
+ VS Code from the internet. wine-binfmt is excluded because Graphe opens .exe files.
+
+Package: gwv-desktop
+Architecture: amd64
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: gwv-settings, gwv-artwork, gwv-themes, gwv-archive, gwv-updater, gwv-apps, graphe, cinnamon-core, nemo-fileroller, lightdm, slick-greeter, xserver-xorg, xwayland, xdg-desktop-portal-xapp, xdg-desktop-portal-gtk, pipewire-audio, network-manager-applet, sudo, mint-y-icons, fonts-noto-core, mesa-vulkan-drivers, libgl1-mesa-dri, os-prober, systemd-timesyncd
+Recommends: vlc, cinnamon-l10n, xdg-user-dirs-gtk, lightdm-settings, gnome-terminal, gnome-calculator, gnome-disk-utility, gnome-system-monitor, baobab, pluma, atril, eog, file-roller, gucharmap, simple-scan, fonts-noto-color-emoji, fonts-dejavu, fonts-liberation, hunspell-el, hunspell-en-us, bluez, blueman, pavucontrol, cups, system-config-printer, ipp-usb, avahi-daemon, printer-driver-foo2zjs, printer-driver-splix, printer-driver-brlaser, printer-driver-escpr, printer-driver-gutenprint, openprinting-ppds, gnome-software, gnome-software-plugin-deb, packagekit, synaptic, timeshift, gparted, ufw, gufw, fwupd, systemd-zram-generator, mesa-va-drivers, vulkan-tools, curl, git, nano, less, bash-completion, man-db, btrfs-progs, ntfs-3g, exfatprogs, dosfstools, unzip, 7zip, gstreamer1.0-plugins-ugly, libavcodec-extra, ffmpegthumbnailer, unrar, mintstick, bulky, deja-dup, cifs-utils, network-manager-openvpn-gnome, seahorse, power-profiles-daemon, smartmontools, ethtool, pulseaudio-utils, wsdd, intel-media-va-driver, i965-va-driver, firmware-intel-sound, firmware-cirrus, firmware-libertas, firmware-intel-misc, gwv-welcome, gwv-nemo-share, gwv-drivers
+Suggests: waterfox, discord, code, gwv-proton-ge, steam-installer, steam-devices, mesa-vulkan-drivers:i386, libgl1-mesa-dri:i386, libgl1:i386, gamemode, mangohud, gamescope, wine, wine64, winetricks
+Conflicts: wine-binfmt
+Filename: pool/gwv-desktop_1.0_amd64.deb
+Size: 2400
+MD5sum: ab05b6e3775ec746c54d8491c701e105
+SHA1: 1128c025fad2add1970262fb05e53fd968d1b0ad
+SHA256: c10adf40e036ed9842bf874aeb86aa176cb1e36a4757938091f03b2bc31c35bd
+SHA512: 226757075d82bed28d6485ba9d64039ad4a51b48888ec5df40c2695ba28268f1cdb5a30b618d1ef7e38adf2aef63d05febc331d3ab72d8e5829b2a7773484ec3
+Description: The GWV desktop: Cinnamon and Graphe
+ Installs everything that makes up GWV. The recommended applications can be
+ removed freely. gwv-apps adds Steam, Wine, GE-Proton, Waterfox, Discord and
+ VS Code from the internet. wine-binfmt is excluded because Graphe opens .exe files.
+
+Package: gwv-drivers
+Architecture: all
+Version: 0.7
+Section: contrib/admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, apt, systemd, kmod,
+ linux-base, pci.ids, nvidia-detect, mokutil
+Conflicts: cinnamon-driver-manager, mintdrivers
+Filename: pool/gwv-drivers_0.7_all.deb
+Size: 18698
+MD5sum: 4b83b688459060b6afc7836997d0aa44
+SHA1: 6f427c1e1763f476cb48c37c0303a58e4eff1349
+SHA256: 54435cefe95e5d23f86fc804e56f9f40e065d8bb84d20054efec513d943ba167
+SHA512: 174ad2345edc5806a4c4e12f438b081fc772f236bf3ea0b35ae6df374a4610b06522641822bd11646842eb566c028123241c28bdc5ad7bc27a957c6dd213e61d
+Description: GWV driver manager
+ Shows the devices that can use an extra driver, says which driver is in use,
+ and changes it: graphics cards from NVIDIA, Wi-Fi from Broadcom, and firmware
+ that the kernel asked for but did not find.
+
+Package: gwv-drivers
+Architecture: all
+Version: 1.0
+Section: contrib/admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, apt, systemd, kmod,
+ linux-base, pci.ids, nvidia-detect, mokutil
+Conflicts: cinnamon-driver-manager, mintdrivers
+Filename: pool/gwv-drivers_1.0_all.deb
+Size: 19378
+MD5sum: 91c5bdac278e47356bba3771b33cc586
+SHA1: 5bcb0fa4dda23d7f12ccad7ff47b4c58b5344b2e
+SHA256: d841c808d4f66ec449a0ed4438057f3fb6243678c00ae0d3391acab5b45a9c1a
+SHA512: a2c742d93748e38f1af99b85c23b34dce5ca606aa3a85b139a2a7a881ba80affd5e7085ecf3da1b10bf08673566dcce772fa6e1280bfd97d8a9022a3105af159
+Description: GWV driver manager
+ Shows the devices that can use an extra driver, says which driver is in use,
+ and changes it: graphics cards from NVIDIA, Wi-Fi from Broadcom, and firmware
+ that the kernel asked for but did not find.
+
+Package: gwv-nemo-share
+Architecture: all
+Version: 0.5
+Maintainer: GWV <gwv@localhost>
+Depends: nemo, python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, acl
+Recommends: avahi-daemon
+Suggests: samba, ufw
+Conflicts: nemo-share
+Filename: pool/gwv-nemo-share_0.5_all.deb
+Size: 12054
+MD5sum: 44630283ec8cab4882ebaaa996904801
+SHA1: b8cbbb8da825a00f0ad8589e680dc93f72327756
+SHA256: dd2c862a7c0b0af7757548e1b813bfc496beed6a0f17ed7046292898f20a88f0
+SHA512: 528980526b68dab2160b31e47182f3ce111455cb84247809d87ef130f274b9b970f3753cd4c98bd0704adc186b2b32c1cb8c07f592fc4cb41714cab2f29a999e
+Description: Share a folder from the Nemo file manager
+ Adds "Sharing options" to the right-click menu of a folder. The Samba server
+ is installed and set up when the first folder is shared, not before.
+
+Package: gwv-nemo-share
+Architecture: all
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: nemo, python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, acl
+Recommends: avahi-daemon
+Suggests: samba, ufw
+Conflicts: nemo-share
+Filename: pool/gwv-nemo-share_1.0_all.deb
+Size: 12844
+MD5sum: e2a5b7d12e6ccc07496a9d081ab41c99
+SHA1: 536553e1c144db5e5a97ed385a752d4e94bd18ae
+SHA256: 431e4ed520455c1201a95234443fbdaf8a24ac144307eb4e5bb18e90ff44480e
+SHA512: 1d3c6484d3efd5944b0420fb0ef9752376aff4054141a192ea621cd2d8a1f8a668ef1673f7b5a03cd3fb14e0177f47aa2cf8c47ac59fb2c6474694b082b2f3c2
+Description: Share a folder from the Nemo file manager
+ Adds "Sharing options" to the right-click menu of a folder. The Samba server
+ is installed and set up when the first folder is shared, not before.
+
+Package: gwv-pi
+Architecture: arm64
+Version: 0.7.2
+Maintainer: GWV <gwv@localhost>
+Depends: linux-image-rpi-v8, raspi-firmware, firmware-brcm80211, bluez-firmware, raspberrypi-archive-keyring, initramfs-tools, btrfs-progs,
+ calamares, xinit, x11-xkb-utils, x11-xserver-utils, systemd-repart, gwv-settings, gwv-artwork, gwv-themes, gwv-archive, gwv-updater, cinnamon-core, nemo-fileroller, lightdm, slick-greeter, xserver-xorg, xwayland, xdg-desktop-portal-xapp, xdg-desktop-portal-gtk, pipewire-audio, network-manager-applet, sudo, mint-y-icons, fonts-noto-core, mesa-vulkan-drivers, libgl1-mesa-dri, systemd-timesyncd, iw, wireless-regdb
+Recommends: firefox, firefox-l10n-el, cinnamon-l10n, xdg-user-dirs-gtk, lightdm-settings, gnome-terminal, gnome-calculator, gnome-disk-utility, gnome-system-monitor, baobab, pluma, atril, eog, file-roller, gucharmap, simple-scan, fonts-noto-color-emoji, fonts-dejavu, fonts-liberation, hunspell-el, hunspell-en-us, bluez, blueman, pavucontrol, cups, system-config-printer, ipp-usb, avahi-daemon, printer-driver-foo2zjs, printer-driver-splix, printer-driver-brlaser, printer-driver-escpr, printer-driver-gutenprint, openprinting-ppds, gnome-software, gnome-software-plugin-deb, packagekit, synaptic, timeshift, gparted, ufw, gufw, systemd-zram-generator, mesa-va-drivers, curl, git, nano, less, bash-completion, man-db, btrfs-progs, ntfs-3g, exfatprogs, dosfstools, unzip, 7zip, gstreamer1.0-plugins-ugly, libavcodec-extra, ffmpegthumbnailer, unrar, mintstick, bulky, deja-dup, cifs-utils, network-manager-openvpn-gnome, seahorse, ethtool, pulseaudio-utils, wsdd, gwv-welcome, gwv-nemo-share
+Filename: pool/gwv-pi_0.7.2_arm64.deb
+Size: 91206
+MD5sum: c6873989f3253182686fb09f1ddc1e64
+SHA1: 81067efd77fa338fc2399de3e296429bc7f62179
+SHA256: 8f1adbf40ab7fff13477e1d1ebfa1dbfa6988efdad4c7a12b9f3381a0c6d2775
+SHA512: e45e2055a314679cffc9c9fec4bd21822c29aa26b50c713ef0d2a3d8e25c8dbad773007787242715b3ad6842b45be4f566b47f6d098a18adfc99dff4df94aedf
+Description: GWV on a Raspberry Pi
+ The desktop with its applications, the kernel and the firmware. Kernel and firmware come from Raspberry Pi, everything else
+ from Debian. Fills the SD card and asks for language, keyboard and user when the Pi starts for the first time.
+ The recommended applications can be removed freely.
+
+Package: gwv-pi
+Architecture: arm64
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: linux-image-rpi-v8, raspi-firmware, firmware-brcm80211, bluez-firmware, raspberrypi-archive-keyring, initramfs-tools, btrfs-progs,
+ calamares, xinit, x11-xkb-utils, x11-xserver-utils, systemd-repart, gwv-settings, gwv-artwork, gwv-themes, gwv-archive, gwv-updater, cinnamon-core, nemo-fileroller, lightdm, slick-greeter, xserver-xorg, xwayland, xdg-desktop-portal-xapp, xdg-desktop-portal-gtk, pipewire-audio, network-manager-applet, sudo, mint-y-icons, fonts-noto-core, mesa-vulkan-drivers, libgl1-mesa-dri, systemd-timesyncd, iw, wireless-regdb
+Recommends: firefox, firefox-l10n-el, cinnamon-l10n, xdg-user-dirs-gtk, lightdm-settings, gnome-terminal, gnome-calculator, gnome-disk-utility, gnome-system-monitor, baobab, pluma, atril, eog, file-roller, gucharmap, simple-scan, fonts-noto-color-emoji, fonts-dejavu, fonts-liberation, hunspell-el, hunspell-en-us, bluez, blueman, pavucontrol, cups, system-config-printer, ipp-usb, avahi-daemon, printer-driver-foo2zjs, printer-driver-splix, printer-driver-brlaser, printer-driver-escpr, printer-driver-gutenprint, openprinting-ppds, synaptic, timeshift, gparted, ufw, gufw, systemd-zram-generator, mesa-va-drivers, curl, git, nano, less, bash-completion, man-db, btrfs-progs, ntfs-3g, exfatprogs, dosfstools, unzip, 7zip, gstreamer1.0-plugins-ugly, libavcodec-extra, ffmpegthumbnailer, unrar, mintstick, bulky, deja-dup, cifs-utils, network-manager-openvpn-gnome, seahorse, ethtool, pulseaudio-utils, wsdd, gwv-welcome, gwv-nemo-share
+Filename: pool/gwv-pi_1.0_arm64.deb
+Size: 93162
+MD5sum: 41ecdf60fdb7f1ab8768684faebfac70
+SHA1: fe2c3137d4a69a0314f7d65fecab8ba1e6da4931
+SHA256: 158973c19c81186f8adc7b779526dddf4069c66a9e9fefc7e53c1ae18bb55b4a
+SHA512: 8c6c6795dc67504d4163c35c3e7567a8010bc53c102d27d8c2ff4815a16b911bd44049d01e964a10c1ff437dd1510bf852b63b977779ecf9447394c08b8ded9a
+Description: GWV on a Raspberry Pi
+ The desktop with its applications, the kernel and the firmware. Kernel and firmware come from Raspberry Pi, everything else
+ from Debian. Fills the SD card and asks for language, keyboard and user when the Pi starts for the first time.
+ The recommended applications can be removed freely.
+
+Package: gwv-settings
+Architecture: all
+Version: 0.7.2
+Maintainer: GWV <gwv@localhost>
+Depends: dpkg (>= 1.17), libglib2.0-bin, ca-certificates, gwv-themes (>= 0.7~)
+Filename: pool/gwv-settings_0.7.2_all.deb
+Size: 14360
+MD5sum: dae8027bc3dee493d2e886e3fc0de0b3
+SHA1: 773fcd607e64c95135f4b72db1636997001913e3
+SHA256: f5ba8313ec62f6b8755c1b64c5a4df9bb4cc91ac92c7e5d60cb7996306a3a332
+SHA512: 44bf5a7c50178aca5545540f9b8e0d945a0bb5e86af3ee5ab4e66214878ce3205649c7cf7412f29494a45d6abd23e13576207cc0ddcca5fc680db4db85bf2113
+Description: GWV default settings
+ Default look, keyboard layouts, login session, preferred applications and
+ package sources. These are only defaults: each user can change them all.
+
+Package: gwv-settings
+Architecture: all
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: dpkg (>= 1.17), libglib2.0-bin, ca-certificates, gwv-themes (>= 1.0~), python3, python3-gi, gir1.2-gtk-3.0
+Filename: pool/gwv-settings_1.0_all.deb
+Size: 16110
+MD5sum: d88b334fef9de9e51eed0088be581903
+SHA1: be85914744e8bea220776dae8b3ad3584d7af968
+SHA256: ba1bc53a238d9db96a9eb186e1a6014df79bbf30b61b8dd25bd18db59f651d74
+SHA512: 044c551517246876d593495a1f78354da14d2ccdde5f769dae506bfe329d9c4b55320134a989d8bc81d0df4de8fb6d779efd4fa384beef447851bb00e5f7daf8
+Description: GWV default settings
+ Default look, keyboard layouts, login session, preferred applications and
+ package sources. These are only defaults: each user can change them all.
+
+Package: gwv-themes
+Architecture: all
+Version: 0.7.2
+Maintainer: GWV <gwv@localhost>
+Depends: gwv-artwork (>= 0.7~), adwaita-icon-theme, mint-y-icons, python3, python3-gi, gir1.2-gtk-3.0
+Conflicts: mint-themes
+Replaces: mint-themes
+Filename: pool/gwv-themes_0.7.2_all.deb
+Size: 4514168
+MD5sum: bfd9bc61e7e9e44c8347cb41f9e528ed
+SHA1: 77dd24a3c66960d3e7021a2cab3346ccbf6eb24e
+SHA256: 72c4fcbad257337f9c17115a0387b4085620952704fac494a917d8259d8b14a5
+SHA512: 5e72487034f71793ac9d42bee6ab683a89deb741a90cfce81dbe11cd92ebe400b6f8a687e8891e295765d3b5a2102bd230b52c1659000501ea93c09dc518edcd
+Description: GWV looks and a window to pick one
+ Fourteen complete looks with wallpaper, windows and icons that belong together.
+ The window themes are the Mint-Y themes by Linux Mint (GPL-3+).
+
+Package: gwv-themes
+Architecture: all
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Provides: gnome-backgrounds
+Depends: gwv-artwork (>= 0.7~), desktop-base, adwaita-icon-theme, mint-y-icons, python3, python3-gi, gir1.2-gtk-3.0
+Conflicts: mint-themes, gnome-backgrounds
+Replaces: mint-themes, gnome-backgrounds
+Filename: pool/gwv-themes_1.0_all.deb
+Size: 4517412
+MD5sum: 22f8375149dc176b3fa5a8eeb6349cee
+SHA1: f09590cfcf793a10667ebe9f9577d19c229ab8b4
+SHA256: 4b35b5d3c69968be852c30c53c90ff70aaf3aa1cb7e8fa516c43c94eab603861
+SHA512: 0e1b6abe2fcc8a8e0c7467ad83917231862ae9521250489140245e8e6fc2a1a52b4fe352b8379e021b57438e9aab9bc50e8ec9713051093b0fcbcffadc19e80b
+Description: GWV looks and a window to pick one
+ Fourteen complete looks with wallpaper, windows and icons that belong together.
+ The window themes are the Mint-Y themes by Linux Mint (GPL-3+).
+
+Package: gwv-updater
+Architecture: all
+Version: 0.7.2
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, python3-gi, gir1.2-gtk-3.0, gir1.2-xapp-1.0,
+ xapp-symbolic-icons, hicolor-icon-theme, pkexec, polkitd, systemd, apt, ca-certificates
+Recommends: timeshift
+Filename: pool/gwv-updater_0.7.2_all.deb
+Size: 38324
+MD5sum: 3de6a015375f840fac519e0f5cf8927a
+SHA1: bace7cc5f1ecd3726ca0837b82eb80afff732c7b
+SHA256: e2b87712e94a4587ab4cdddb78904cc418a79cf688d9c9f05ed18ca775f9e796
+SHA512: 9d93f064924cb540755c02796705a4757130b599e6a8a1475f8d9cd985801f16404ddaa3ac6097d6036b94b5b64fc54d9f49e6e967cb61b015e3c6ce88d8b9d5
+Description: GWV update manager
+ Shows the waiting updates in the panel and installs them: security fixes,
+ kernel, graphics drivers, Steam, Discord, applications and the system.
+ Takes a Timeshift snapshot first and never removes important packages.
+
+Package: gwv-updater
+Architecture: all
+Version: 1.0
+Section: admin
+Maintainer: GWV <gwv@localhost>
+Depends: python3 (>= 3.11), python3-apt, python3-gi, gir1.2-gtk-3.0, gir1.2-xapp-1.0,
+ xapp-symbolic-icons, hicolor-icon-theme, pkexec, polkitd, systemd, apt, ca-certificates
+Recommends: timeshift
+Filename: pool/gwv-updater_1.0_all.deb
+Size: 38876
+MD5sum: ee7cd5463068416f7fd0657c7e1bd736
+SHA1: 75261d900064b2f36117abe674aebe672b03fc70
+SHA256: 640ccb17242e5718bea0c8fe475909aea30f448478199406c4e41fb22295f3e7
+SHA512: 795b6dca3b64a04f8c179e05cc1c5fc5839523cb95c7e1d184f480ea2987a79b40de4ebdaa28be881149b234a91e2f4f608bdda57e1e387c471efc1652ecafb1
+Description: GWV update manager
+ Shows the waiting updates in the panel and installs them: security fixes,
+ kernel, graphics drivers, Steam, Discord, applications and the system.
+ Takes a Timeshift snapshot first and never removes important packages.
+
+Package: gwv-welcome
+Architecture: all
+Version: 0.7
+Maintainer: GWV <gwv@localhost>
+Depends: gwv-artwork, python3, python3-gi, gir1.2-gtk-3.0
+Filename: pool/gwv-welcome_0.7_all.deb
+Size: 7190
+MD5sum: c0c053fc16fe553baa86fb78cc313898
+SHA1: 699a4762877d63e354cc07ecb8e6b1f841cdb4d9
+SHA256: 95d54b6643ef0712495ac0f6d53dd47ea02d4b210d03802754acc36aff507b4a
+SHA512: 58c96038bd5918d4da8327635448426bc3f13f9c156268396e35938775a657943492708bd54f6e2740c913c1a97e3ff58dc27018dab38f19005d3a30ddc0e35a
+Description: GWV welcome window
+ Shows the first steps after installing GWV: look, snapshots, updates,
+ drivers, backup and firewall. Opens at login until that is switched off.
+
+Package: gwv-welcome
+Architecture: all
+Version: 1.0
+Maintainer: GWV <gwv@localhost>
+Depends: gwv-artwork, python3, python3-gi, gir1.2-gtk-3.0
+Filename: pool/gwv-welcome_1.0_all.deb
+Size: 7990
+MD5sum: 609d0986e360007997c4b334b4d66c8f
+SHA1: b2d3b44abbbcc8320bfb2a8034e69e4a3591b82a
+SHA256: ed5a81c066f8ca951354d16fc3ad6212c2a8e4f09af3214726af711a6635cc73
+SHA512: 42397361a37fac6661dd1d6bf9f7e93fa12c7390732dd6d5b791195331ad06522b3a1f34d744f00a71394b0cb4e2f3a789fb552ebfa69d79ef298155bb85a077
+Description: GWV welcome window
+ Shows the first steps after installing GWV: look, snapshots, updates,
+ drivers, backup and firewall. Opens at login until that is switched off.
+
