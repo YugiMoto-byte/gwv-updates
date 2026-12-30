@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GWV</title><meta name="description" content="A rolling Linux system with the Cinnamon desktop."><link rel="icon" href="logo.png"><style>:root{color-scheme:dark;--bg:#1a1f3d;--ink:#e9e9f5;--soft:#a9adca;--blue:#a9c1ff;--line:#30365c;--code:#232949;--red:#40203a;--alert:#ff9c92}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,"Noto Sans",Ubuntu,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}p{margin:0 0 .8em}ul,ol{margin:0;padding-left:1.2em}li{margin:.35em 0}small{color:var(--soft)}
+.hero{position:relative;height:clamp(380px,42vw,540px);background:linear-gradient(180deg,#232850,#3a3a62 70%);color:#fff}
+.name{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:clamp(40px,8vw,112px) 24px 0}.name img{width:60px;height:60px;display:block;margin-bottom:12px;filter:grayscale(1) brightness(1.9)}
+.name h1{margin:0;font-size:clamp(2.4rem,6vw,3.5rem);line-height:1.1;letter-spacing:.02em}.name p{max-width:27em;margin:.5em 0 0;font-size:1.15rem;line-height:1.5;color:#ecebf8}
+.pic{position:absolute;inset:0 0 0 24%;background:url(hero.webp) 88% 45%/cover;-webkit-mask:linear-gradient(90deg,#0000,#000 46%);mask:linear-gradient(90deg,#0000,#000 46%)}
+.hero svg{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(70px,11vw,140px)}main>section:first-child{padding-top:20px}
+main{max-width:920px;margin:0 auto;padding:0 24px 40px}section{padding:52px 0 0}h2{margin:0 0 18px;font-size:1.55rem;line-height:1.25}h3{margin:0 0 6px;font-size:1.08rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}.alert{background:var(--red);border-top:4px solid var(--alert);padding:20px 22px 10px}
+.alert h3,.red{color:var(--alert)}.alert h3{font-size:1.45rem;line-height:1.25;margin-bottom:10px}
+dl{display:grid;grid-template-columns:190px 1fr;margin:30px 0 0}dt,dd{margin:0;padding:18px 0 8px;border-top:1px solid var(--line)}dt{font-weight:700;padding-right:18px}
+.list{list-style:none;padding:0}.list li{display:grid;grid-template-columns:190px 1fr auto;gap:0 18px;margin:0;padding:11px 0;border-top:1px solid var(--line)}
+pre{background:var(--code);border-radius:6px;padding:14px 16px;overflow-x:auto;font-size:.92rem}ol+p{margin-top:1em}.button{display:inline-block;background:#2f5fa8;color:#fff;text-decoration:none;padding:12px 24px;border-radius:6px;font-weight:600}
+footer{max-width:872px;margin:30px auto 0;padding:20px 0 44px;color:var(--soft);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:920px){footer{margin:30px 24px 0}}
+@media (max-width:640px){.hero{height:430px}.name{padding-top:30px}.pic{inset:150px 0 0;background-position:80% 50%;-webkit-mask:linear-gradient(180deg,#0000,#000 40%);mask:linear-gradient(180deg,#0000,#000 40%)}}
+@media (max-width:640px){dl,.list li{grid-template-columns:1fr}dt{padding-bottom:0}dd{border:0;padding-top:4px}}</style></head>
+<body><header class="hero"><div class="pic" role="img" aria-label="A village on a cliff by the sea in the evening"></div>
+<div class="name"><img src="logo.png" alt=""><h1>GWV</h1><p>A rolling Linux system with the Cinnamon desktop.</p></div><svg viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C170 8 330 18 520 66S900 138 1200 58V150H0Z" fill="#2c3157"/>
+<path d="M0 104C220 40 420 70 620 104S1010 146 1200 98V150H0Z" fill="#232849"/><path d="M0 134C260 92 470 104 700 132S1060 150 1200 132V151H0Z" fill="#1a1f3d"/></svg></header>
+<main>
+<section id="read"><h2>Please read this first</h2>
+<div class="two">
+<div class="alert"><h3>No support, no warranty</h3>
+<p>GWV is one person's <strong>hobby project</strong>, not a commercial product. It comes <strong>without any warranty or promise of support</strong>,
+and you download and use it <strong>at your own risk</strong>.</p></div>
+<div class="alert"><h3>Security risk</h3>
+<p>By using GWV you <strong>accept a security risk</strong>, because it lacks thorough testing and support. Nobody has checked it for security
+problems independently, and <strong>no guarantees are made about the security or integrity of the distribution</strong>.</p></div></div>
+<dl>
+<dt>Other risks</dt><dd><p>Installing a system can erase data, so <strong>back up your files first</strong>.</p>
+<p>GWV follows Debian testing, so it changes often, and <strong>an update can sometimes break something</strong>.
+<strong>Don't use it on a computer that you depend on for important work.</strong></p></dd>
+<dt class="red">Warning for NVIDIA users</dt><dd><p><strong>GWV has not been tested with NVIDIA cards.</strong> The Driver Manager can install NVIDIA's driver,
+but the screen may stay black or games may not run properly. Start GWV from the USB stick first, without installing it, and see whether the picture is right.</p></dd>
+<dt>Tested hardware</dt><dd><p>Desktop PC: AMD Ryzen 5 5600G with its built-in Radeon graphics, Gigabyte B550 GAMING X V2 board.<br>
+Laptop, only partly: Lenovo IdeaPad Y700.</p>
+<p>Other hardware may work, but nobody has tried it yet. <strong>Only the basic functions were tested</strong>, such as starting, installing, network,
+sound and updates. There has been no heavy or long-term testing.</p></dd></dl></section>
+<section id="download"><h2>Download</h2>
+<p><strong>Coming soon.</strong> The image for 64-bit PCs is still being tested.</p>
+<h3>What you need</h3>
+<ul><li>A 64-bit PC (Intel or AMD) and a USB stick with 8 GB or more. The disk space needed will be listed here with the first release.</li>
+<li>An internet connection during the installation.</li>
+<li>Steam, Discord, VS Code and Waterfox are <strong>not part of the download</strong>. The installer gets them from their makers, and their own terms apply.</li></ul></section>
+<section><h2>GWV's own programs</h2>
+<p>The first release is being tested. The programs will appear here as soon as it is ready.</p></section>
+
+<section><h2>Updates</h2>
+<p>There is nothing to download by hand. The Update Manager in GWV looks at this address by itself and lists new versions together with those
+of Debian and the other makers. Every package list is signed; GWV refuses anything that was changed on the way.</p>
+</section>
+<section><h2>About GWV</h2>
+<p><strong>The purpose of GWV</strong> is a desktop that is ready for games and Windows programs right after the installation. It aims to be as easy to use
+as Linux Mint, but with newer software. Steam, Wine, GE-Proton and Graphe are set up for you.</p>
+<p><strong>GWV starts with a Mediterranean theme</strong>, above all Greece: white villages by the sea, old towns, olive trees and evening light.
+You can choose between several looks, each with its own wallpaper and matching colours for windows and icons. The picture at the top of this page is one of them, Blue hour. <strong>Other themes are an idea for later releases.</strong></p>
+<p>GWV is <strong>based on Debian testing, so it can be unstable</strong>. That is the price of getting new versions early.</p>
+<p>GWV's own programs and artwork were <strong>created mostly by Claude</strong>, the AI from Anthropic.</p>
+<p>GWV is <strong>heavily inspired by Linux Mint</strong>: the Update Manager, the Driver Manager and much of the rest are modelled on Mint's, and the
+desktop (Cinnamon) and window themes (Mint-Y) are made by the Linux Mint team.</p>
+<p>The programs in GWV come from many makers, and each keeps its own licence.</p></section>
+</main>
+<footer>Updated 29 December 2026. GWV is based on Debian testing. It is not made or endorsed by the Debian project or Linux Mint.</footer>
+</body></html>
